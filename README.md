@@ -9,6 +9,15 @@ designed for an educational RISC-V processor and Verilog SoC workflow.
 > listed below. It does not currently implement `FENCE`, `ECALL`, or
 > `EBREAK`. It also does not support labels or pseudo-instructions.
 
+
+# Download the beta build application down here
+>**Download:** [RV32I Assembler v0.1.0](https://github.com/cubistmind/RISC-V-rv32i-assmebler/releases/tag/v0.1.0)
+
+
+https://github.com/user-attachments/assets/a8747456-cc2c-4055-81f2-a83fb6038c39
+
+
+
 ## Features
 
 -   Interactive assembly input through Windows PowerShell or Command
