@@ -11,7 +11,7 @@ designed for an educational RISC-V processor and Verilog SoC workflow.
 
 
 # Download the beta build application down here
->**Download:** [RV32I Assembler v1.0](https://github.com/cubistmind/RISC-V-rv32i-assmebler/releases/tag/v1.0)
+>**Download:** [RV32I Assembler v1.0](https://github.com/cubistmind/RISC-V-rv32i-assmebler/releases/tag/v0.1.0)
 
 
 https://github.com/user-attachments/assets/a8747456-cc2c-4055-81f2-a83fb6038c39
