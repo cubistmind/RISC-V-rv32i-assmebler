@@ -295,8 +295,19 @@ Assembly entered in terminal
 -   Add automated encoding tests for every supported instruction.
 -   Add a one-command build and simulation workflow.
 
-## Project purpose
+## LICENSE:
 
-This project demonstrates assembly parsing in C, RISC-V instruction
-encoding, and generation of machine-code files for a processor
+
+Copyright © 2026 [Manjurul Elahi Tanjil]
+
+This project is licensed under the **Apache License 2.0**.
+
+You are free to use, modify, distribute, and build upon this software, including for commercial purposes, subject to the terms and conditions of the license.
+
+See the [LICENSE](LICENSE) file for the complete license text.
+
+SPDX-License-Identifier: Apache-2.0
+
+# This project demonstrates assembly parsing in C, RISC-V instruction
+encoding, and generation of machine-code files for RISC-V RV32I 5-stage pipelined processor
 implemented in Verilog.
